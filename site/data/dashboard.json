@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T14:26:51.854140+08:00",
-  "latestTime": "2026-12-01 14:26:51",
+  "generatedAt": "2026-12-01T16:15:06.949360+08:00",
+  "latestTime": "2026-12-01 16:15:06",
   "snapshots": [
     {
       "time": "2026-10-23 18:44:32",
@@ -29764,6 +29764,161 @@
     },
     {
       "time": "2026-12-01 14:26:51",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "No Asteroids",
+          "points": 131107,
+          "platform": "Steam"
+        },
+        {
+          "rank": 2,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "points": 91821,
+          "platform": "Steam"
+        },
+        {
+          "rank": 3,
+          "name": "Guildrun",
+          "points": 60515,
+          "platform": "Steam"
+        },
+        {
+          "rank": 4,
+          "name": "NIGHT-RUNNERS PROLOGUE",
+          "points": 41062,
+          "platform": "Steam"
+        },
+        {
+          "rank": 5,
+          "name": "Beyond These Stars",
+          "points": 29683,
+          "platform": "Game Pass"
+        },
+        {
+          "rank": 6,
+          "name": "Zombie Assault: Resurgence",
+          "points": 28590,
+          "platform": "Steam"
+        },
+        {
+          "rank": 7,
+          "name": "ONE PIECE: Grand Gourmet",
+          "points": 25023,
+          "platform": "Steam"
+        },
+        {
+          "rank": 8,
+          "name": "GRANDIA HD Remaster",
+          "points": 24939,
+          "platform": "Steam"
+        },
+        {
+          "rank": 9,
+          "name": "WORKS: Motorsport Factory",
+          "points": 24425,
+          "platform": "Steam"
+        },
+        {
+          "rank": 10,
+          "name": "PC Store Together",
+          "points": 24355,
+          "platform": "Steam"
+        },
+        {
+          "rank": 11,
+          "name": "ArcheAge Chronicles",
+          "points": 22654,
+          "platform": "Steam"
+        },
+        {
+          "rank": 12,
+          "name": "Devices Tycoon",
+          "points": 21152,
+          "platform": "Steam"
+        },
+        {
+          "rank": 13,
+          "name": "侠影录",
+          "points": 20595,
+          "platform": "Steam"
+        },
+        {
+          "rank": 14,
+          "name": "Avatar Legends: The Fighting Game",
+          "points": 19593,
+          "platform": "Steam"
+        },
+        {
+          "rank": 15,
+          "name": "States of Power",
+          "points": 18604,
+          "platform": "Steam"
+        },
+        {
+          "rank": 16,
+          "name": "Ski-E-O! Ski Resort Tycoon",
+          "points": 18345,
+          "platform": "Steam"
+        },
+        {
+          "rank": 17,
+          "name": "Castlevania Dominus Collection",
+          "points": 18043,
+          "platform": "Steam"
+        },
+        {
+          "rank": 18,
+          "name": "World Apart",
+          "points": 17976,
+          "platform": "Steam"
+        },
+        {
+          "rank": 19,
+          "name": "Sonic Adventure 2",
+          "points": 17490,
+          "platform": "Steam"
+        },
+        {
+          "rank": 20,
+          "name": "Warfare Legacy Collection",
+          "points": 17474,
+          "platform": "Steam"
+        },
+        {
+          "rank": 21,
+          "name": "Sengoku Rance",
+          "points": 17375,
+          "platform": "Steam"
+        },
+        {
+          "rank": 22,
+          "name": "How They Built the Pyramids",
+          "points": 16478,
+          "platform": "Steam"
+        },
+        {
+          "rank": 23,
+          "name": "Three Kingdoms : Alias",
+          "points": 16104,
+          "platform": "Steam"
+        },
+        {
+          "rank": 24,
+          "name": "Tavern Manager Simulator",
+          "points": 15728,
+          "platform": "Steam"
+        },
+        {
+          "rank": 25,
+          "name": "Dungeonbound",
+          "points": 15456,
+          "platform": "Steam"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-01 16:15:06",
       "rows": [
         {
           "rank": 1,
