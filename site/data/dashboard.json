@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-10T16:15:07.264251+08:00",
-  "latestTime": "2026-11-10 16:15:07",
+  "generatedAt": "2026-12-01T12:15:08.908330+08:00",
+  "latestTime": "2026-12-01 12:15:05",
   "snapshots": [
     {
       "time": "2026-10-23 18:44:32",
@@ -29448,6 +29448,161 @@
           "rank": 25,
           "name": "CRYO",
           "points": 14702,
+          "platform": "Steam"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-01 12:15:05",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "No Asteroids",
+          "points": 116205,
+          "platform": "Steam"
+        },
+        {
+          "rank": 2,
+          "name": "Guildrun",
+          "points": 59725,
+          "platform": "Steam"
+        },
+        {
+          "rank": 3,
+          "name": "NIGHT-RUNNERS PROLOGUE",
+          "points": 40501,
+          "platform": "Steam"
+        },
+        {
+          "rank": 4,
+          "name": "Beyond These Stars",
+          "points": 29313,
+          "platform": "Game Pass"
+        },
+        {
+          "rank": 5,
+          "name": "Zombie Assault: Resurgence",
+          "points": 28039,
+          "platform": "Steam"
+        },
+        {
+          "rank": 6,
+          "name": "GRANDIA HD Remaster",
+          "points": 24441,
+          "platform": "Steam"
+        },
+        {
+          "rank": 7,
+          "name": "ONE PIECE: Grand Gourmet",
+          "points": 24281,
+          "platform": "Steam"
+        },
+        {
+          "rank": 8,
+          "name": "WORKS: Motorsport Factory",
+          "points": 23984,
+          "platform": "Steam"
+        },
+        {
+          "rank": 9,
+          "name": "Gold Mining Simulator - Definitive Edition",
+          "points": 23100,
+          "platform": "Steam"
+        },
+        {
+          "rank": 10,
+          "name": "ArcheAge Chronicles",
+          "points": 22068,
+          "platform": "Steam"
+        },
+        {
+          "rank": 11,
+          "name": "PC Store Together",
+          "points": 21064,
+          "platform": "Steam"
+        },
+        {
+          "rank": 12,
+          "name": "侠影录",
+          "points": 20344,
+          "platform": "Steam"
+        },
+        {
+          "rank": 13,
+          "name": "Devices Tycoon",
+          "points": 19974,
+          "platform": "Steam"
+        },
+        {
+          "rank": 14,
+          "name": "Avatar Legends: The Fighting Game",
+          "points": 19511,
+          "platform": "Steam"
+        },
+        {
+          "rank": 15,
+          "name": "States of Power",
+          "points": 18572,
+          "platform": "Steam"
+        },
+        {
+          "rank": 16,
+          "name": "SHRED A BILLION",
+          "points": 17852,
+          "platform": "Steam"
+        },
+        {
+          "rank": 17,
+          "name": "World Apart",
+          "points": 17813,
+          "platform": "Steam"
+        },
+        {
+          "rank": 18,
+          "name": "Creator Chronicles",
+          "points": 17659,
+          "platform": "Steam"
+        },
+        {
+          "rank": 19,
+          "name": "Castlevania Dominus Collection",
+          "points": 17330,
+          "platform": "Steam"
+        },
+        {
+          "rank": 20,
+          "name": "Sonic Adventure 2",
+          "points": 17321,
+          "platform": "Steam"
+        },
+        {
+          "rank": 21,
+          "name": "Sengoku Rance",
+          "points": 17106,
+          "platform": "Steam"
+        },
+        {
+          "rank": 22,
+          "name": "Ski-E-O! Ski Resort Tycoon",
+          "points": 17047,
+          "platform": "Steam"
+        },
+        {
+          "rank": 23,
+          "name": "Warfare Legacy Collection",
+          "points": 16819,
+          "platform": "Steam"
+        },
+        {
+          "rank": 24,
+          "name": "MX vs ATV Legends",
+          "points": 16222,
+          "platform": "Steam"
+        },
+        {
+          "rank": 25,
+          "name": "Three Kingdoms : Alias",
+          "points": 16090,
           "platform": "Steam"
         }
       ]
