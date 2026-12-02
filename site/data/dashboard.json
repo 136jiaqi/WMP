@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T09:30:06.991253+08:00",
-  "latestTime": "2026-12-02 09:30:06",
+  "generatedAt": "2026-12-02T10:15:05.933039+08:00",
+  "latestTime": "2026-12-02 10:15:05",
   "snapshots": [
     {
       "time": "2026-10-23 18:44:32",
@@ -31314,6 +31314,161 @@
     },
     {
       "time": "2026-12-02 09:30:06",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "points": 140333,
+          "platform": "Steam"
+        },
+        {
+          "rank": 2,
+          "name": "No Asteroids",
+          "points": 137880,
+          "platform": "Steam"
+        },
+        {
+          "rank": 3,
+          "name": "Guildrun",
+          "points": 60850,
+          "platform": "Steam"
+        },
+        {
+          "rank": 4,
+          "name": "NIGHT-RUNNERS PROLOGUE",
+          "points": 41297,
+          "platform": "Steam"
+        },
+        {
+          "rank": 5,
+          "name": "Zombie Assault: Resurgence",
+          "points": 28740,
+          "platform": "Steam"
+        },
+        {
+          "rank": 6,
+          "name": "PC Store Together",
+          "points": 26557,
+          "platform": "Steam"
+        },
+        {
+          "rank": 7,
+          "name": "GRANDIA HD Remaster",
+          "points": 25569,
+          "platform": "Steam"
+        },
+        {
+          "rank": 8,
+          "name": "WORKS: Motorsport Factory",
+          "points": 24805,
+          "platform": "Steam"
+        },
+        {
+          "rank": 9,
+          "name": "ArcheAge Chronicles",
+          "points": 23327,
+          "platform": "Steam"
+        },
+        {
+          "rank": 10,
+          "name": "Devices Tycoon",
+          "points": 21179,
+          "platform": "Steam"
+        },
+        {
+          "rank": 11,
+          "name": "侠影录",
+          "points": 20860,
+          "platform": "Steam"
+        },
+        {
+          "rank": 12,
+          "name": "How They Built the Pyramids",
+          "points": 20475,
+          "platform": "Steam"
+        },
+        {
+          "rank": 13,
+          "name": "Avatar Legends: The Fighting Game",
+          "points": 19648,
+          "platform": "Steam"
+        },
+        {
+          "rank": 14,
+          "name": "Ski-E-O! Ski Resort Tycoon",
+          "points": 19590,
+          "platform": "Steam"
+        },
+        {
+          "rank": 15,
+          "name": "States of Power",
+          "points": 18609,
+          "platform": "Steam"
+        },
+        {
+          "rank": 16,
+          "name": "World Apart",
+          "points": 18104,
+          "platform": "Steam"
+        },
+        {
+          "rank": 17,
+          "name": "Sonic Adventure 2",
+          "points": 17793,
+          "platform": "Steam"
+        },
+        {
+          "rank": 18,
+          "name": "Sengoku Rance",
+          "points": 17656,
+          "platform": "Steam"
+        },
+        {
+          "rank": 19,
+          "name": "Warfare Legacy Collection",
+          "points": 17560,
+          "platform": "Steam"
+        },
+        {
+          "rank": 20,
+          "name": "Tavern Manager Simulator",
+          "points": 16316,
+          "platform": "Steam"
+        },
+        {
+          "rank": 21,
+          "name": "Three Kingdoms : Alias",
+          "points": 16114,
+          "platform": "Steam"
+        },
+        {
+          "rank": 22,
+          "name": "Dungeonbound",
+          "points": 16112,
+          "platform": "Steam"
+        },
+        {
+          "rank": 23,
+          "name": "Never Sort By Color",
+          "points": 15307,
+          "platform": "Steam"
+        },
+        {
+          "rank": 24,
+          "name": "IGTAP: an Incremental Game That's Also a Platformer",
+          "points": 15187,
+          "platform": "Steam"
+        },
+        {
+          "rank": 25,
+          "name": "STARDUST: Wish of Witch",
+          "points": 14806,
+          "platform": "Steam"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-02 10:15:05",
       "rows": [
         {
           "rank": 1,
