@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T04:15:06.003119+08:00",
-  "latestTime": "2026-12-03 04:15:05",
+  "generatedAt": "2026-12-03T06:15:06.090309+08:00",
+  "latestTime": "2026-12-03 06:15:05",
   "snapshots": [
     {
       "time": "2026-10-23 18:44:32",
@@ -33013,6 +33013,161 @@
           "rank": 25,
           "name": "STARDUST: Wish of Witch",
           "points": 14806,
+          "platform": "Steam"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-03 06:15:05",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Warhammer 40,000: Dawn of War IV",
+          "points": 208918,
+          "platform": "Steam"
+        },
+        {
+          "rank": 2,
+          "name": "No Asteroids",
+          "points": 152285,
+          "platform": "Steam"
+        },
+        {
+          "rank": 3,
+          "name": "Guildrun",
+          "points": 61272,
+          "platform": "Steam"
+        },
+        {
+          "rank": 4,
+          "name": "NIGHT-RUNNERS PROLOGUE",
+          "points": 41734,
+          "platform": "Steam"
+        },
+        {
+          "rank": 5,
+          "name": "DRAGON QUEST MONSTERS: The Withered World",
+          "points": 36957,
+          "platform": "Steam"
+        },
+        {
+          "rank": 6,
+          "name": "Zombie Assault: Resurgence",
+          "points": 29773,
+          "platform": "Steam"
+        },
+        {
+          "rank": 7,
+          "name": "PC Store Together",
+          "points": 29610,
+          "platform": "Steam"
+        },
+        {
+          "rank": 8,
+          "name": "GRANDIA HD Remaster",
+          "points": 25742,
+          "platform": "Steam"
+        },
+        {
+          "rank": 9,
+          "name": "WORKS: Motorsport Factory",
+          "points": 25339,
+          "platform": "Steam"
+        },
+        {
+          "rank": 10,
+          "name": "ArcheAge Chronicles",
+          "points": 24129,
+          "platform": "Steam"
+        },
+        {
+          "rank": 11,
+          "name": "How They Built the Pyramids",
+          "points": 23013,
+          "platform": "Steam"
+        },
+        {
+          "rank": 12,
+          "name": "Devices Tycoon",
+          "points": 21251,
+          "platform": "Steam"
+        },
+        {
+          "rank": 13,
+          "name": "Avatar Legends: The Fighting Game",
+          "points": 19783,
+          "platform": "Steam"
+        },
+        {
+          "rank": 14,
+          "name": "Sonic Adventure 2",
+          "points": 19362,
+          "platform": "Steam"
+        },
+        {
+          "rank": 15,
+          "name": "States of Power",
+          "points": 18764,
+          "platform": "Steam"
+        },
+        {
+          "rank": 16,
+          "name": "World Apart",
+          "points": 18213,
+          "platform": "Steam"
+        },
+        {
+          "rank": 17,
+          "name": "Warfare Legacy Collection",
+          "points": 18089,
+          "platform": "Steam"
+        },
+        {
+          "rank": 18,
+          "name": "Sengoku Rance",
+          "points": 17947,
+          "platform": "Steam"
+        },
+        {
+          "rank": 19,
+          "name": "Dungeonbound",
+          "points": 17829,
+          "platform": "Steam"
+        },
+        {
+          "rank": 20,
+          "name": "Tavern Manager Simulator",
+          "points": 16625,
+          "platform": "Steam"
+        },
+        {
+          "rank": 21,
+          "name": "Three Kingdoms : Alias",
+          "points": 16261,
+          "platform": "Steam"
+        },
+        {
+          "rank": 22,
+          "name": "IGTAP: an Incremental Game That's Also a Platformer",
+          "points": 15599,
+          "platform": "Steam"
+        },
+        {
+          "rank": 23,
+          "name": "GON: God Of Nothing",
+          "points": 14939,
+          "platform": "Steam"
+        },
+        {
+          "rank": 24,
+          "name": "STARDUST: Wish of Witch",
+          "points": 14859,
+          "platform": "Steam"
+        },
+        {
+          "rank": 25,
+          "name": "Woman Simulator",
+          "points": 14765,
           "platform": "Steam"
         }
       ]
