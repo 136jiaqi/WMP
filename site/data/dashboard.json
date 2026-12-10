@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T04:15:06.376495+08:00",
-  "latestTime": "2026-12-11 04:15:06",
+  "generatedAt": "2026-12-11T06:15:06.398384+08:00",
+  "latestTime": "2026-12-11 06:15:06",
   "snapshots": [
     {
       "time": "2026-10-23 18:44:32",
@@ -35499,6 +35499,161 @@
     },
     {
       "time": "2026-12-11 04:15:06",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Guildrun",
+          "points": 70567,
+          "platform": "Steam"
+        },
+        {
+          "rank": 2,
+          "name": "Drunken Goddess Reflux",
+          "points": 68347,
+          "platform": "Steam"
+        },
+        {
+          "rank": 3,
+          "name": "NIGHT-RUNNERS PROLOGUE",
+          "points": 49962,
+          "platform": "Steam"
+        },
+        {
+          "rank": 4,
+          "name": "Coral Island",
+          "points": 46832,
+          "platform": "Steam"
+        },
+        {
+          "rank": 5,
+          "name": "KINGDOM HEARTS HD 2.5 ReMIX",
+          "points": 28131,
+          "platform": "Steam"
+        },
+        {
+          "rank": 6,
+          "name": "Dungeonbound",
+          "points": 23371,
+          "platform": "Steam"
+        },
+        {
+          "rank": 7,
+          "name": "Quadrillion Carrots",
+          "points": 21918,
+          "platform": "Steam"
+        },
+        {
+          "rank": 8,
+          "name": "States of Power",
+          "points": 21478,
+          "platform": "Steam"
+        },
+        {
+          "rank": 9,
+          "name": "Sengoku Rance",
+          "points": 21398,
+          "platform": "Steam"
+        },
+        {
+          "rank": 10,
+          "name": "Avatar Legends: The Fighting Game",
+          "points": 20856,
+          "platform": "Steam"
+        },
+        {
+          "rank": 11,
+          "name": "Car Flipper",
+          "points": 19848,
+          "platform": "Steam"
+        },
+        {
+          "rank": 12,
+          "name": "KORRIDOR",
+          "points": 19372,
+          "platform": "Steam"
+        },
+        {
+          "rank": 13,
+          "name": "GON: God Of Nothing",
+          "points": 17902,
+          "platform": "Steam"
+        },
+        {
+          "rank": 14,
+          "name": "Three Kingdoms : Alias",
+          "points": 17335,
+          "platform": "Steam"
+        },
+        {
+          "rank": 15,
+          "name": "Warota: I Live Next to The Demon King's Castle LOL",
+          "points": 16700,
+          "platform": "Steam"
+        },
+        {
+          "rank": 16,
+          "name": "IGTAP: an Incremental Game That's Also a Platformer",
+          "points": 16678,
+          "platform": "Steam"
+        },
+        {
+          "rank": 17,
+          "name": "Here Comes the Horde",
+          "points": 16673,
+          "platform": "Steam"
+        },
+        {
+          "rank": 18,
+          "name": "Mega Man Zero/ZX Legacy Collection",
+          "points": 16534,
+          "platform": "Steam"
+        },
+        {
+          "rank": 19,
+          "name": "Zombie Apocalypse Together",
+          "points": 16330,
+          "platform": "Steam"
+        },
+        {
+          "rank": 20,
+          "name": "Woman Simulator",
+          "points": 15687,
+          "platform": "Steam"
+        },
+        {
+          "rank": 21,
+          "name": "Orc Incremental",
+          "points": 15618,
+          "platform": "Steam"
+        },
+        {
+          "rank": 22,
+          "name": "R-Type Tactics I • II Cosmos",
+          "points": 15575,
+          "platform": "Steam"
+        },
+        {
+          "rank": 23,
+          "name": "LEGO The Lord of the Rings",
+          "points": 15501,
+          "platform": "Steam"
+        },
+        {
+          "rank": 24,
+          "name": "Deadzone Rogue 2 Playtest",
+          "points": 15408,
+          "platform": "Steam"
+        },
+        {
+          "rank": 25,
+          "name": "Go Next!",
+          "points": 15058,
+          "platform": "Steam"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-11 06:15:06",
       "rows": [
         {
           "rank": 1,
