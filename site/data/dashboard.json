@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T00:15:06.419093+08:00",
-  "latestTime": "2026-12-11 00:15:06",
+  "generatedAt": "2026-12-11T02:15:06.377006+08:00",
+  "latestTime": "2026-12-11 02:15:06",
   "snapshots": [
     {
       "time": "2026-10-23 18:44:32",
@@ -35338,6 +35338,161 @@
           "rank": 25,
           "name": "Go Next!",
           "points": 14906,
+          "platform": "Steam"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-11 02:15:06",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Guildrun",
+          "points": 69963,
+          "platform": "Steam"
+        },
+        {
+          "rank": 2,
+          "name": "Drunken Goddess Reflux",
+          "points": 65513,
+          "platform": "Steam"
+        },
+        {
+          "rank": 3,
+          "name": "NIGHT-RUNNERS PROLOGUE",
+          "points": 49940,
+          "platform": "Steam"
+        },
+        {
+          "rank": 4,
+          "name": "Coral Island",
+          "points": 44183,
+          "platform": "Steam"
+        },
+        {
+          "rank": 5,
+          "name": "KINGDOM HEARTS HD 2.5 ReMIX",
+          "points": 28130,
+          "platform": "Steam"
+        },
+        {
+          "rank": 6,
+          "name": "Dungeonbound",
+          "points": 23088,
+          "platform": "Steam"
+        },
+        {
+          "rank": 7,
+          "name": "States of Power",
+          "points": 21478,
+          "platform": "Steam"
+        },
+        {
+          "rank": 8,
+          "name": "Quadrillion Carrots",
+          "points": 21374,
+          "platform": "Steam"
+        },
+        {
+          "rank": 9,
+          "name": "Sengoku Rance",
+          "points": 21028,
+          "platform": "Steam"
+        },
+        {
+          "rank": 10,
+          "name": "Avatar Legends: The Fighting Game",
+          "points": 20855,
+          "platform": "Steam"
+        },
+        {
+          "rank": 11,
+          "name": "Car Flipper",
+          "points": 19663,
+          "platform": "Steam"
+        },
+        {
+          "rank": 12,
+          "name": "KORRIDOR",
+          "points": 19102,
+          "platform": "Steam"
+        },
+        {
+          "rank": 13,
+          "name": "GON: God Of Nothing",
+          "points": 17896,
+          "platform": "Steam"
+        },
+        {
+          "rank": 14,
+          "name": "Three Kingdoms : Alias",
+          "points": 17330,
+          "platform": "Steam"
+        },
+        {
+          "rank": 15,
+          "name": "IGTAP: an Incremental Game That's Also a Platformer",
+          "points": 16678,
+          "platform": "Steam"
+        },
+        {
+          "rank": 16,
+          "name": "Here Comes the Horde",
+          "points": 16621,
+          "platform": "Steam"
+        },
+        {
+          "rank": 17,
+          "name": "Warota: I Live Next to The Demon King's Castle LOL",
+          "points": 16441,
+          "platform": "Steam"
+        },
+        {
+          "rank": 18,
+          "name": "Mega Man Zero/ZX Legacy Collection",
+          "points": 16351,
+          "platform": "Steam"
+        },
+        {
+          "rank": 19,
+          "name": "Zombie Apocalypse Together",
+          "points": 16295,
+          "platform": "Steam"
+        },
+        {
+          "rank": 20,
+          "name": "Woman Simulator",
+          "points": 15676,
+          "platform": "Steam"
+        },
+        {
+          "rank": 21,
+          "name": "Orc Incremental",
+          "points": 15613,
+          "platform": "Steam"
+        },
+        {
+          "rank": 22,
+          "name": "R-Type Tactics I • II Cosmos",
+          "points": 15555,
+          "platform": "Steam"
+        },
+        {
+          "rank": 23,
+          "name": "LEGO The Lord of the Rings",
+          "points": 15489,
+          "platform": "Steam"
+        },
+        {
+          "rank": 24,
+          "name": "Deadzone Rogue 2 Playtest",
+          "points": 15407,
+          "platform": "Steam"
+        },
+        {
+          "rank": 25,
+          "name": "Go Next!",
+          "points": 15053,
           "platform": "Steam"
         }
       ]
